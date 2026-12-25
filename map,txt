@@ -1,0 +1,17 @@
+# Anime-Nexus/
+
+Anime-Nexus/
+│
+├── index.html
+├── community.html
+├── join.html
+│
+├── css/
+│   └── style.css
+│
+├── js/
+│   └── script.js
+│
+└── assets/
+    ├── images/
+    └── videos/
