@@ -184,14 +184,14 @@ h1, h2, h3 {font-family: var(--font-heading);}
         padding: 1.5rem clamp(1rem, 4vw, 4rem);
 
         .anime-card {
-        position:relative;
-        flex: 0 0 300px;
-        width: 300px;
-        aspect-ratio: 16 / 9;
-        overflow: hidden;
-        border: 1px solid var(--secondary-color);
-        border-radius: 0.75rem;
-        background-color: var(--background-color);
+            position:relative;
+            flex: 0 0 300px;
+            width: 300px;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border: 1px solid var(--secondary-color);
+            border-radius: 0.75rem;
+            background-color: var(--background-color);
         }
 
         .card-media {
