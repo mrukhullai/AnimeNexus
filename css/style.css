@@ -8,12 +8,12 @@
     /* Colors */
     --primary-color: #54349a;
     --background-color: #FFFFFF;
-    --secondary-color: #ffffff;
+    --secondary-color: #FFFFFF;
     --post-secondary-color: #8e8c8c;
     --text-color: #24213A;
 
     /* Typography */
-    --font-logo: 'Cinzel Decorative', serif;
+    --font-decor: 'Cinzel Decorative', serif;
     --font-heading: 'Cinzel', serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -48,14 +48,14 @@ h1, h2, h3 {font-family: var(--font-heading);}
     flex-wrap: wrap;
     border-bottom: 3px solid #2e1065;
 
-    .logo {
-        font-family: var(--font-logo);
+    .decor {
+        font-family: var(--font-decor);
         font-size: clamp(1.5rem, 2vw, 2.5rem);
         font-weight: bold;
         color: var(--secondary-color);
 
         .highlight {
-            color: #ac64f0; 
+            color: #b172eb; 
         }
     }
     
@@ -76,7 +76,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
                 position: absolute;
                 width: 100%;
                 height: 2px;
-                background-color: #FFFFFF;
+                background-color: var(--secondary-color);
                 left: 0;
                 bottom: -6px;
                 transform: scaleX(0);
@@ -85,7 +85,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
             }
 
             &:hover {
-                color: #FFFFFF;
+                color: var(--secondary-color);
 
                 &::after {
                     transform: scaleX(1);
@@ -94,7 +94,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
             }
 
             &:focus-visible {
-                outline: 2px solid #FFFFFF;
+                outline: 2px solid var(--secondary-color);
                 outline-offset: 6px;
                 border-radius: 2px;
             }
@@ -123,7 +123,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
         transition: background-color 200ms ease, transform 200ms ease;
 
         &:hover {
-            background-color: #422779;
+            background-color: var(--primary-color);
             transform: translateY(-2px);
         }
 
@@ -165,7 +165,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
             }
 
             &:focus-visible {
-                outline: 3px solid #ac64f0;
+                outline: 3px solid var(--primary-color);
                 outline-offset: 3px;
             }
 
@@ -182,22 +182,41 @@ h1, h2, h3 {font-family: var(--font-heading);}
         overflow-x: auto;
         gap: 1.25rem;
         padding: 1.5rem clamp(1rem, 4vw, 4rem);
-    }
 
-    .anime-card {
+        .anime-card {
+        position:relative;
         flex: 0 0 300px;
         width: 300px;
         aspect-ratio: 16 / 9;
         overflow: hidden;
-        border: 1px solid #e4dcf4;
+        border: 1px solid var(--secondary-color);
         border-radius: 0.75rem;
-        background-color: #f4f0ff;
-    }
+        background-color: var(--background-color);
+        }
 
-    .card-media {
-        display: block;
-        width: 100%;
-        height: 100%;
-        object-fit: contain;
+        .card-media {
+            display: block;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+        }
+
+        .card-overlay {
+            font-family: var(--font-decor);
+            position: absolute;
+            max-width: calc(100% - 1.5rem);
+            bottom: 0;
+            left: 1px;
+            right: 0;
+            padding: 0.5rem 0.75rem 0 0;
+            background: rgb(
+                from color-mix(in oklch, black 60%, var(--text-color))
+                r g b / 70%
+            );
+            color: var(--secondary-color);
+            backdrop-filter: blur(1px);
+            border-radius: 0.5rem;
+            pointer-events: none;
+        }
     }
 }
