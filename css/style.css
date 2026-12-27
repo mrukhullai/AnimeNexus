@@ -24,9 +24,7 @@ body {
     color: var(--text-color);
 }
 
-h1, h2, h3 {
-    font-family: var(--font-heading);
-}
+h1, h2, h3 {font-family: var(--font-heading);}
 
 .sr-only {
         position: absolute;
