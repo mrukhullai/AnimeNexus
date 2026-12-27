@@ -13,7 +13,7 @@
     --text-color: #24213A;
 
     /* Typography */
-    --font-decor: 'Cinzel Decorative', serif;
+    --font-logo: 'Cinzel Decorative', serif;
     --font-heading: 'Cinzel', serif;
     --font-body: 'Inter', sans-serif;
 }
@@ -48,8 +48,8 @@ h1, h2, h3 {font-family: var(--font-heading);}
     flex-wrap: wrap;
     border-bottom: 3px solid #2e1065;
 
-    .decor {
-        font-family: var(--font-decor);
+    .logo {
+        font-family: var(--font-logo);
         font-size: clamp(1.5rem, 2vw, 2.5rem);
         font-weight: bold;
         color: var(--secondary-color);
@@ -202,7 +202,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
         }
 
         .card-overlay {
-            font-family: var(--font-decor);
+            font-family: var(--font-logo);
             position: absolute;
             max-width: calc(100% - 1.5rem);
             bottom: 0;
