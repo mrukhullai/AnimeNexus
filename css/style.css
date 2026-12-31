@@ -186,9 +186,6 @@ h3 {
         }
     }
 
-    .anime-row {
-        display: flex;
-        flex-wrap: nowrap;
     .anime-shelf {
         margin-top: 1rem;
         padding: 0 clamp(1rem, 4vw, 4rem);
