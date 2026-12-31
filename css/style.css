@@ -1,10 +1,12 @@
-*{
+* {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 :root {
+    interpolate-size: allow-keywords;
+
     /* Colors */
     --primary-color: #54349a;
     --background-color: #FFFFFF;
@@ -22,20 +24,25 @@ body {
     font-family: var(--font-body);
     background-color: var(--background-color);
     color: var(--text-color);
+    margin-bottom: 2rem;
 }
 
-h1, h2, h3 {font-family: var(--font-heading);}
+h1,
+h2,
+h3 {
+    font-family: var(--font-heading);
+}
 
 .sr-only {
-        position: absolute;
-        width: 1px;
-        height: 1px;
-        padding: 0;
-        margin: -1px;
-        overflow: hidden;
-        clip-path: inset(50%);
-        white-space: nowrap;
-        border: 0;
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+    white-space: nowrap;
+    border: 0;
 }
 
 .navbar {
@@ -47,6 +54,7 @@ h1, h2, h3 {font-family: var(--font-heading);}
     gap: 1rem;
     flex-wrap: wrap;
     border-bottom: 3px solid #2e1065;
+    border-end-start-radius: 1.5rem;
 
     .logo {
         font-family: var(--font-logo);
@@ -55,10 +63,10 @@ h1, h2, h3 {font-family: var(--font-heading);}
         color: var(--secondary-color);
 
         .highlight {
-            color: #b172eb; 
+            color: #b172eb;
         }
     }
-    
+
     ul {
         list-style: none;
         display: flex;
@@ -102,11 +110,11 @@ h1, h2, h3 {font-family: var(--font-heading);}
     }
 }
 
-.hero{
+.hero {
     text-align: center;
     padding: 2rem 2rem;
 
-    h1{
+    h1 {
         font-size: clamp(2rem, 1vw, 4rem);
         color: var(--primary-color);
     }
