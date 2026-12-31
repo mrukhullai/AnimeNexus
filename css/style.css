@@ -138,15 +138,14 @@ h3 {
         &:focus-visible {
             outline: 3px solid var(--primary-color);
             background-color: var(--secondary-color);
-            color:var(--text-color);
+            color: var(--text-color);
             outline-offset: -4px;
         }
     }
 }
 
-.anime-category{
-
-    .category-navigation{
+.anime-category {
+    .category-navigation {
         display: flex;
         flex-wrap: wrap;
         align-items: stretch;
@@ -154,7 +153,7 @@ h3 {
         padding: 0 clamp(1rem, 4vw, 4rem);
         margin-top: 1rem;
 
-        button{
+        button {
             padding: 0.9rem 0.15rem 0.75rem;
             border: 0;
             border-bottom: 3px solid transparent;
@@ -174,7 +173,7 @@ h3 {
 
             &:focus-visible {
                 outline: 3px solid var(--primary-color);
-                outline-offset: 3px;
+                background: color-mix(in oklch, #8e8c8c 20%, transparent);
             }
 
             &.active {
