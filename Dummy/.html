@@ -8,9 +8,27 @@
         .highlight {
             color: #a855f7; /* Turns only "Nexus" purple while "Anime" stays white */
         }
+
+        .toggle-checkbox{
+            display:none;
+            -webkit-appearance: none;
+        }
     </style>
 </head>
 <body>
     <h1>Discover. Discuss. <span class="highlight">Connect.</span></h1>
+
+    <input type="checkbox" class="toggle-checkbox" aria-label="Like">
 </body>
 </html>
+
+.favorite input::before {
+    content: "☆";
+    font-size: 2rem;
+    color: gray;
+}
+
+.favorite input:checked::before {
+    content: "★";
+    color: gold;
+}
