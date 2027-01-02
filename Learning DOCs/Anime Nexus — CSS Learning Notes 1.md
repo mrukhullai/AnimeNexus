@@ -30,7 +30,7 @@ The current documentation is organized around the actual HTML, CSS, and asset im
 | Category controls | `.category-navigation`, `button[data-category]` | tab-like states | Interface only |
 | Shelves | `.anime-shelf`, `.anime-row` | Flexbox horizontal strip | Implemented |
 | Cards | `<article>`, `<video>`, overlay, checkbox | fixed 16:9 cards | Visual implementation |
-| Grid | `.grid-view` CSS only | responsive CSS Grid | Prepared, inactive |
+| Grid | No `.grid-view` applied | responsive CSS Grid | Prepared, inactive |
 | Favourite | native checkbox | pseudo-element stars | Visual, not persisted |
 | Show All | `<input>` control | reveal and hover states | Interface only |
 

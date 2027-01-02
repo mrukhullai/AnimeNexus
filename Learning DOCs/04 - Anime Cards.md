@@ -58,7 +58,7 @@ object-fit: contain;
 
 `object-fit: contain` preserves the entire video/image poster rather than cropping it. Depending on the source's aspect ratio, this can leave visible blank regions inside the 16:9 card.
 
-All eight cards use local posters under `assets/images/`. The Jujutsu Kaisen entry uses a missing video path and is mostly useful here for poster presentation unless the media is added.
+All eight cards use local posters under `assets/images/`. Seven reference the missing `./assets/videos/jjk.mp4` file. The Black Clover card has no video source.
 
 See [[06 - Pages and Assets]] for the file inventory.
 

@@ -30,8 +30,8 @@ The following features reflect what exists in the current codebase.
 | Horizontal anime shelves | The New Releases and New Series shelves use a non-wrapping, horizontally scrollable Flexbox layout. | Implemented |
 | Anime cards | Eight cards use 16:9 media areas with posters, titles and genre labels. | Implemented |
 | Poster media | Eight local poster images are available and used as video poster artwork. | Implemented |
-| Video element structure | Cards contain `<video>` elements with muted, looping and inline-playback attributes. | Implemented structurally |
-| Hover and focus overlays | A card overlay remains positioned over the media and displays title and genre information. | Implemented |
+| Video element structure | Cards contain muted, inline `<video>` elements with posters; seven also include `loop` and a source reference. | Implemented structurally |
+| Card overlays | A positioned overlay displays title and genre information over the media, with hover/focus interactions. | Implemented |
 | Long-title handling | Long titles are clamped to one line and expand on hover. | Implemented with CSS |
 | Favourite checkbox interface | Each card has a custom checkbox rendered as a star; it switches between outline and gold star states. | Implemented visually |
 | Show All control | A Show All button is shown on shelf hover or keyboard focus. | Interface only; no activation logic |
@@ -46,7 +46,7 @@ The following features reflect what exists in the current codebase.
 - The favourite control changes appearance while it is checked, but there is no persistence or application-level favourite model.
 - The category buttons have `data-category` values but no JavaScript handlers, and the displayed shelves do not change when a category is selected.
 - The Show All controls have no JavaScript activation logic.
-- The cards reference `./assets/videos/jjk.mp4`, but no `assets/videos/` directory or video file exists in the repository. The One Piece, Jujutsu Kaisen and other video entries therefore rely on their poster images unless a matching video asset is supplied locally.
+- Seven cards reference `./assets/videos/jjk.mp4`, but no `assets/videos/` directory or video file exists in the repository. These cards rely on their poster images in the current project.
 - The `Black Clover` card is a `<video>` with a poster but has no `src` attribute.
 - No search, filtering, backend service, account system or data API is implemented.
 
@@ -94,7 +94,13 @@ AnimeNexus/
 ├── Dummy/
 │   └── .html
 └── Learning DOCs/
-    └── Anime Nexus — CSS Learning Notes 1.md
+    ├── Anime Nexus — CSS Learning Notes 1.md
+    ├── 01 - HTML Structure.md
+    ├── CSS Foundation.md
+    ├── 03 - Navigation and Hero.md
+    ├── 04 - Anime Cards.md
+    ├── 05 - Layout and Responsiveness.md
+    └── 06 - Pages and Assets.md
 ```
 
 ### Key Files
@@ -107,7 +113,7 @@ AnimeNexus/
 - `assets/images/` - Local poster and artwork assets used by the anime cards.
 - `map,txt` - A small repository layout reference; the filename contains a comma.
 - `Dummy/.html` - Experimental HTML/CSS content for favourite and title styling.
-- `Learning DOCs/` - Personal CSS learning notes tied to the project's implementation.
+- `Learning DOCs/` - HTML and CSS learning notes tied to the project's implementation, with a reference index.
 
 ## Getting Started
 
@@ -142,12 +148,12 @@ No `npm install`, package installation or build step is required.
 - Category and shelf markup
 - Horizontal anime cards
 - Poster-based card presentation
-- Hover/focus overlay styling
+- Card overlay and hover/focus styling
 - Custom star checkbox styling
 - Shared CSS variables and nested component styles
 - Responsive spacing and sizing rules
 
-### Currently Under Development
+### Planned or Interface Only
 
 - Category selection behavior
 - Show All and grid-view behavior

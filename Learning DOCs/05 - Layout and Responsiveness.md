@@ -43,7 +43,7 @@ Although written together in nested CSS, the combined selector has two parts:
 - hide WebKit scrollbars
 - hide cards 11 and later when the row is not `.grid-view`
 
-The second rule is surprising because the anime row currently contains only eight cards. It is prepared for a future list containing more than ten items.
+The second rule does not hide any cards in the current rows, which each contain four cards. It applies to rows containing more than ten items.
 
 ## Shelf spacing
 

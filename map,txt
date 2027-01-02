@@ -5,6 +5,9 @@ Anime-Nexus/
 ├── index.html
 ├── community.html
 ├── join.html
+├── README.md
+├── map,txt
+├── .gitignore
 │
 ├── css/
 │   └── style.css
@@ -12,6 +15,15 @@ Anime-Nexus/
 ├── js/
 │   └── script.js
 │
-└── assets/
-    ├── images/
-    └── videos/
+├── assets/
+│   └── images/
+├── Dummy/
+│   └── .html
+└── Learning DOCs/
+    ├── Anime Nexus — CSS Learning Notes 1.md
+    ├── 01 - HTML Structure.md
+    ├── CSS Foundation.md
+    ├── 03 - Navigation and Hero.md
+    ├── 04 - Anime Cards.md
+    ├── 05 - Layout and Responsiveness.md
+    └── 06 - Pages and Assets.md
